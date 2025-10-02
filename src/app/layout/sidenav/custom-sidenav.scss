@@ -1,0 +1,33 @@
+.sidenav-header {
+    padding-top: 24px;
+    text-align: center;
+
+    >img {
+        border-radius: 100%;
+        margin-bottom: 10px;
+        object-fit: cover;
+    }
+
+    .header-text {
+        height: 3rem;
+
+        >h2 {
+            margin: 0;
+            font-size: 1rem;
+            line-height: 1.5rem;
+            //color: #333;
+        }
+
+        >p {
+            margin: 0;
+            font-size: 0.8rem;
+            //color: #666;
+        }
+    }
+
+    .hide-header-text {
+        opacity: 0;
+        height: 0 !important;
+    }
+
+}

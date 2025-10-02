@@ -1,0 +1,19 @@
+:host * {
+    transition: all 500ms ease-in-out;
+}
+
+.menu-item {
+    border-left: 5px solid;
+    border-left-color: transparent;
+}
+
+.selected-menu-item {
+    border-left: 3px solid;
+    border-left-color: #943e97;
+    background: rgb(0, 0, 0, 0.05);
+}
+
+.indented {
+    --mat-list-item-leading-icon-start-space: 48px; 
+    margin-left: 5px;
+}

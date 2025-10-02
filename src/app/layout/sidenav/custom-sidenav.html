@@ -1,0 +1,13 @@
+<div class="sidenav-header">
+  <img src="/assets/images/devninjaLogo.png" alt="Dev Ninja Logo"  [style]="{'width': profilePicSize(), 'height': profilePicSize()}"  />
+  <div class="header-text" [class.hide-header-text]="sideNavCollapsed()">
+    <h2>My Application </h2>
+    <p>Navigation Menu</p>
+  </div>
+  {{profilePicSize()}}
+</div>
+<mat-nav-list>
+  @for (item of menuItems(); track $index) {
+  <app-menu-item [item]="item" [collapsed]="sideNavCollapsed()"></app-menu-item>
+  }
+</mat-nav-list>
