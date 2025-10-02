@@ -31,3 +31,7 @@
     }
 
 }
+
+:host * {
+    transition: all 300ms ease-in-out;
+}

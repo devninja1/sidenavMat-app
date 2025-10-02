@@ -1,7 +1,7 @@
 <a mat-list-item class="menu-item" [routerLink]="item().route" routerLinkActive="selected-menu-item"
     #rla="routerLinkActive" [activated]="rla.isActive" (click)="toggleNestedMenu()">
 
-    <mat-icon [fontSet]="rla.isActive ? 'material-icons' : 'material-icons-outlined'" matListItemIcon>
+    <mat-icon [fontSet]="rla.isActive ? 'material-icons' : 'material-icons-outlined'" matListItemIcon title="{{item().label}}">
         {{ item().icon }}
     </mat-icon>
 
@@ -13,7 +13,6 @@
     <span matListItemMeta>
         @if(nestedMenuOpen()){
         <mat-icon>expand_less</mat-icon>
-
         }
         @else{
         <mat-icon>expand_more</mat-icon>
@@ -28,7 +27,7 @@
     @for(subItem of item().subItems; track $index){
     <a mat-list-item class="menu-item" [routerLink]="subItem.route" routerLinkActive #rla2="routerLinkActive"
         [activated]="rla2.isActive">
-        <mat-icon [fontSet]="rla2.isActive ? 'material-icons' : 'material-icons-outlined'" matListItemIcon>
+        <mat-icon [fontSet]="rla2.isActive ? 'material-icons' : 'material-icons-outlined'" matListItemIcon title="{{subItem.label}}">
             {{ subItem.icon }}
         </mat-icon>
 
